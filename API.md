@@ -6,11 +6,11 @@ WhyJustRun has many API's, mostly based on the IOF XML Standard.
 
 ## Start List
 
-    http://whyjustrun.ca/iof/2.0.3/events/741/start_list.xml
+    http://whyjustrun.ca/iof/2.0.3/events/#{event_id}/start_list.xml
 
 ## Result List
 
-    http://whyjustrun.ca/iof/2.0.3/events/741/result_list.xml
+    http://whyjustrun.ca/iof/2.0.3/events/#{event_id}/result_list.xml
 
 ## Organization List
 
