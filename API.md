@@ -28,6 +28,10 @@ Write access is also available for IOF XML 3.0, in order to post event results t
 
 ## Organization List
 
+Organization list is available in the IOF XML 3.0 Standard.
+
+   http://whyjustrun.ca/iof/3.0/organization_list.xml
+
 ## Event List (coming soon)
 
 All club's in the WhyJustRun system are listed.
