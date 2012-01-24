@@ -1,1 +1,1 @@
-Welcome to the WhyJustRun2 wiki!
+[https://github.com/russellporter/WhyJustRun2/wiki/API](API Documentation)
