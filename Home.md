@@ -1,1 +1,1 @@
-[https://github.com/russellporter/WhyJustRun2/wiki/API](API Documentation)
+[API Documentation](https://github.com/russellporter/WhyJustRun2/wiki/API)
