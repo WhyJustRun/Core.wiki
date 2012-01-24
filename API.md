@@ -2,8 +2,6 @@
 
 WhyJustRun has many API's, mostly based on the IOF XML Standard.
 
-Currently available:
-
 ## Entry List
 
 ## Start List
