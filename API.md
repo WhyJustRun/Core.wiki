@@ -32,13 +32,10 @@ Organization list is available in the IOF XML 3.0 Standard.
 
     http://whyjustrun.ca/iof/3.0/organization_list.xml
 
+All club's in the WhyJustRun system are listed.
+
 ## Event List
 
-    http://whyjustrun.ca/iof/3.0/event_list.xml
+A list of all events a given user is organizing
 
-URL Parameters: 
-
-- `limit` (limits the number of returned events)
-- `apiKey` (only events that a given user is organizing)
-
-All club's in the WhyJustRun system are listed.
+    http://whyjustrun.ca/iof/3.0/event_list.xml?apiKey=#{api_key}
