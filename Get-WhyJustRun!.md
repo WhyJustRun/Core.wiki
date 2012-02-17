@@ -7,5 +7,5 @@ Currently, we have two clubs using WhyJustRun:
 
 Feel free to submit pull requests with bug fixes and improvements to our projects on Github:
 
-* (WhyJustRun app)[https://github.com/russellporter/WhyJustRun/]
-* (WhyJustRun api's)[https://github.com/russellporter/WhyJustRun2/])
+* [WhyJustRun app](https://github.com/russellporter/WhyJustRun/)
+* [WhyJustRun IOF API](https://github.com/russellporter/WhyJustRun2/)
