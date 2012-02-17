@@ -38,4 +38,4 @@ All club's in the WhyJustRun system are listed.
 
 A list of all events a given user is organizing
 
-    http://whyjustrun.ca/iof/3.0/event_list.xml?apiKey=#{api_key}
+    http://whyjustrun.ca/iof/3.0/users/#{user_id}/event_list.xml
