@@ -22,9 +22,9 @@ Result list is available in the IOF XML 2.0.3 and 3.0 Standards.
 
     http://whyjustrun.ca/iof/2.0.3/events/#{event_id}/result_list.xml
 
-Write access is also available for IOF XML 3.0, in order to post event results to WhyJustRun. To send results to WhyJustRun, send the Result List XML in the body of an HTTP POST request to the below URL. You can get an API Key by logging into your WhyJustRun account and viewing your Profile. You can only post results for events you are an organizer of. You can post the data multiple times to do live result posting.
+Write access is also available for IOF XML 3.0, in order to post event results to WhyJustRun. To send results to WhyJustRun, send the Result List XML in the body of an HTTP POST request to the below URL. HTTP Basic Auth is used for authenticating your WhyJustRun account.
 
-    http://whyjustrun.ca/iof/3.0/events/#{event_id}/result_list.xml?apiKey=#{api_key}
+    http://whyjustrun.ca/iof/3.0/events/#{event_id}/result_list.xml
 
 ## Organization List
 
@@ -36,6 +36,6 @@ All club's in the WhyJustRun system are listed.
 
 ## Event List
 
-A list of all events a given user is organizing
+A list of all events a given user is organizing (HTTP Basic Auth required)
 
-    http://whyjustrun.ca/iof/3.0/users/#{api_key}/event_list.xml
+    http://whyjustrun.ca/iof/3.0/users/event_list.xml
