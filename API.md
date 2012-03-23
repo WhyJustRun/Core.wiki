@@ -39,3 +39,22 @@ All club's in the WhyJustRun system are listed.
 A list of all events a given user is organizing (HTTP Basic Auth required)
 
     http://whyjustrun.ca/iof/3.0/users/event_list.xml
+
+## iCal Feed
+
+A standard iCal feed for use with any calendaring software (Google Calendar, Outlook, iCal, etc). Has upcoming and recently past events, but won't have all past events for a club.
+
+    http://whyjustrun.ca/club/#{club_id}/events.ics
+
+## FullCalendar feed
+
+A JSON events feed designed for use with FullCalendar. Start and end GET parameters are UTC timestamps.
+
+    http://whyjustrun.ca/club/#{club_id}/events.json?start=#{start_utc_timestamp}&end=#{end_utc_timestamp}
+
+Sample FullCalendar embed code:
+
+    $('#calendar').fullCalendar({
+    	events: 'http://whyjustrun.ca/club/#{club_id}/events.json'
+    });
+
