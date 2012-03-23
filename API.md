@@ -16,13 +16,19 @@ Start list is available in the IOF XML 2.0.3 Standard.
 
 ## Result List
 
+### GET
+
 Result list is available in the IOF XML 2.0.3 and 3.0 Standards.
 
     http://whyjustrun.ca/iof/3.0/events/#{event_id}/result_list.xml
 
     http://whyjustrun.ca/iof/2.0.3/events/#{event_id}/result_list.xml
 
+### POST
+
 Write access is also available for IOF XML 3.0, in order to post event results to WhyJustRun. To send results to WhyJustRun, send the Result List XML in the body of an HTTP POST request to the below URL. HTTP Basic Auth is used for authenticating your WhyJustRun account.
+
+** Note **: this will overwrite pre-existing results for the event. Additionally, providing the User id is recommended: if there are multiple users in WhyJustRun with the same name, without the User id, live results posting will fail.
 
     http://whyjustrun.ca/iof/3.0/events/#{event_id}/result_list.xml
 
