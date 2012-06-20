@@ -27,11 +27,16 @@ Before you start adding events, it is useful to do some other administration of 
 
 Go ahead and add event series and additional administrators now. To add people, they will have to already have a OrienteerApp account (this won't be a problem after your first club event when everyone will be registered already).
 
+
+#### Header photo
 You will also want to add a header photo for your clubsite. Go to the "Customize design" section to do this. The photo should be 1300 pixels wide, and no more than 150 pixels tall. Also try to use a very high quality photo, so you can have a 2600x300 pixel sized version of the header, for Retina display support when we add it in the future.
 
 Also upload a high resolution logo of your club from this page (at least 1000x1000 pixels). This isn't currently used anywhere but will be soon.
 
+#### CSS
 You can also upload a custom CSS style to change the styling of your clubsite. Note that this may break at any time with updates to the web app, so don't heavily rely on it.
+
+You can check out [Kooteney's css sheet](http://data.whyjustrun.ca/koc/style.css). The best is to use something like Firebug in Firefox (or the equivalent in Chrome) to experiment with changing the css.
 
 ### Event Series
 
