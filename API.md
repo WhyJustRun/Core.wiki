@@ -50,6 +50,8 @@ A list of all events for a club
 
     http://whyjustrun.ca/iof/3.0/clubs/#{club_id}/event_list.xml?start=#{start_utc_timestamp}&end=#{end_utc_timestamp}
 
+The start and end times are UTC Unix timestamps
+
 ## iCal Feed
 
 A standard iCal feed for use with any calendaring software (Google Calendar, Outlook, iCal, etc). Has upcoming and recently past events, but won't have all past events for a club.
