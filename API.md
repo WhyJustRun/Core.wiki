@@ -50,7 +50,11 @@ A list of all events for a club
 
     http://whyjustrun.ca/iof/3.0/clubs/#{club_id}/event_list.xml?start=#{start_utc_timestamp}&end=#{end_utc_timestamp}
 
-The start and end times are UTC Unix timestamps
+A list of all significant events associated with a club (contains major events at nearby clubs, and national/international events)
+
+    http://whyjustrun.ca/iof/3.0/clubs/#{club_id}/event_list/significant.xml?start=#{start_utc_timestamp}&end=#{end_utc_timestamp}
+
+The start and end times are UTC Unix timestamps, and both are optional parameters.
 
 ## iCal Feed
 
