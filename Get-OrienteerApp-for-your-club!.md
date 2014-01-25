@@ -49,6 +49,10 @@ Resource pages are totally customizable pages where you can add any freeform con
 
 You can add your club's orienteering maps to our site to make it easier for event organizers to access maps. Click the add map button on the "Maps" page to load the form, then you can paste a URL to where your OCAD file is hosted (we do not host OCAD files for new clubs), so users can easily download it. The form also allows you to upload an image of the map (you should export this from OCAD), since we don't have a way to render images from OCAD files on our server. Uploading an image makes the map pages much more usable for club members, especially those that don't have a copy of OCAD, and will let you generate a "banner image" a small snapshot of the map shown next to events associated with the map on the home page. After pressing Save, you'll be taken to the new map page. To generate the "banner image", press "Edit" to go to the form again, and then press Generate to take a random slice of the map image. Keep pressing generate until you're happy with the banner image.
 
+## Pinterest (Rich Pin support)
+
+We integrate with Pinterest to allow users to easily pin course maps. If your clubsite is a subdomain of whyjustrun.ca, rich pinning will work automatically. If you are using a custom domain, you need to apply to get your domain approved. To get it approved, use a URL to an event on your clubsite with the pin validator. [Apply here](http://developers.pinterest.com/rich_pins/validator/)
+
 Feel free to submit pull requests with bug fixes and improvements to our projects on Github:
 
 * [OrienteerApp Clubsite](https://github.com/OrienteerApp/Clubsite)
