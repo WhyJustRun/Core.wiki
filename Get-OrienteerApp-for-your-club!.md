@@ -53,6 +53,8 @@ You can add your club's orienteering maps to our site to make it easier for even
 
 We integrate with Pinterest to allow users to easily pin course maps. If your clubsite is a subdomain of whyjustrun.ca, rich pinning will work automatically. If you are using a custom domain, you need to apply to get your domain approved. To get it approved, use a URL to an event on your clubsite with the pin validator. [Apply here](http://developers.pinterest.com/rich_pins/validator/)
 
+***
+
 Feel free to submit pull requests with bug fixes and improvements to our projects on Github:
 
 * [OrienteerApp Clubsite](https://github.com/OrienteerApp/Clubsite)
