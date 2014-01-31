@@ -1,3 +1,3 @@
-[API Documentation](https://github.com/OrienteerApp/OrienteerApp/wiki/API)
+[API Documentation](https://github.com/WhyJustRun/Core/wiki/API)
 
-[Get OrienteerApp for your club](https://github.com/OrienteerApp/OrienteerApp/wiki/Get-OrienteerApp-for-your-club!)
+[Get WhyJustRun for your club](https://github.com/WhyJustRun/Core/wiki/Get-WhyJustRun-for-your-club!)
