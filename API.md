@@ -56,6 +56,8 @@ A list of all significant events associated with a club (contains major events a
 
 The start and end times are UTC Unix timestamps, and both are optional parameters.
 
+The list will be sorted in ascending order of start date.
+
 ## iCal Feed
 
 A standard iCal feed for use with any calendaring software (Google Calendar, Outlook, iCal, etc). Has upcoming and recently past events, but won't have all past events for a club.
@@ -65,6 +67,8 @@ A standard iCal feed for use with any calendaring software (Google Calendar, Out
 ## JSON Events List (FullCalendar compatible)
 
 A JSON events feed designed for use with FullCalendar. Start and end GET parameters are UTC timestamps. Also provides description, latitude, longitude for events.
+
+The list will be sorted in ascending order of start date.
 
     https://whyjustrun.ca/club/#{club_id}/events.json?start=#{start_utc_timestamp}&end=#{end_utc_timestamp}
 
