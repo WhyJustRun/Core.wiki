@@ -62,11 +62,6 @@ The list will be sorted in ascending order of start date.
 
 A standard iCal feed for use with any calendaring software (Google Calendar, Outlook, iCal, etc). Has upcoming and recently past events, but won't have all past events for a club.
 
-
-    https://whyjustrun.ca/club/#{club_id}/events.webcal
-
-or (deprecated):
-
     https://whyjustrun.ca/club/#{club_id}/events.ics
 
 ## JSON Events List (FullCalendar compatible)
