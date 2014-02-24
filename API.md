@@ -32,6 +32,16 @@ Write access is also available for IOF XML 3.0, in order to post event results t
 
     https://whyjustrun.ca/iof/3.0/events/#{event_id}/result_list.xml
 
+### Live Results
+
+You can upload live results for an event via a POST request to:
+
+    https://whyjustrun.ca/iof/3.0/events/#{event_id}/live_result_list.xml
+
+Fetch the live results with a GET request
+
+   https://whyjustrun.ca/iof/3.0/events/#{event_id}/live_result_list.xml
+
 ## Organization List
 
 Organization list is available in the IOF XML 3.0 Standard.
