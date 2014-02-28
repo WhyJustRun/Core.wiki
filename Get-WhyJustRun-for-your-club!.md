@@ -1,6 +1,6 @@
 # Getting your clubsite
 
-The first step to using WhyJustRun (also known as OrienteerApp) is getting your clubsite, the web app that is specially for your club. We host the web app on our servers, and will initially set up your clubsite as as subdomain of whyjustrun.ca. You can later change the domain name once you are happy with your clubsite and are ready to replace your existing club website.
+The first step to using WhyJustRun is getting your clubsite, the web app that is specially for your club. We host the web app on our servers, and will initially set up your clubsite as as subdomain of whyjustrun.ca. You can later change the domain name once you are happy with your clubsite and are ready to replace your existing club website.
 
 1. Register for a WhyJustRun account if you haven't already. This account works across all clubs using WhyJustRun (GVOC, KOC, FWOC, Stars, VICO, SAGE, etc). If you haven't yet, you can go [here](http://whyjustrun.ca/users/sign_up/) to set up your account.
 2. Email support@whyjustrun.ca to get your clubsite, in the message, mention the email address you signed up with so we know who to give administrator access to. Also provide us a URL to your club's Facebook Page in order to take advantage of Facebook Page integration.
@@ -57,5 +57,5 @@ We integrate with Pinterest to allow users to easily pin course maps. If your cl
 
 Feel free to submit pull requests with bug fixes and improvements to our projects on Github:
 
-* [OrienteerApp Clubsite](https://github.com/OrienteerApp/Clubsite)
-* [OrienteerApp](https://github.com/OrienteerApp/OrienteerApp)
+* [WhyJustRun Clubsite](https://github.com/WhyJustRun/Clubsite)
+* [WhyJustRun](https://github.com/WhyJustRun/Core)
