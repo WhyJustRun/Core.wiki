@@ -52,7 +52,7 @@ All club's in the WhyJustRun system are listed.
 
 ## Event List
 
-**Formats**
+### Formats
 
 - IOF XML 3.0 (`.xml`) (use URL parameter `iof_version=3.0`)
 - IOF XML 2.0.3 (`.xml`) (use URL parameter `iof_version=2.0.3`)
@@ -61,7 +61,7 @@ All club's in the WhyJustRun system are listed.
 
 (use the file extension to select the format)
 
-**Parameters**
+### Parameters
 
 These are URL parameters - all parameters are optional.
 
@@ -74,7 +74,7 @@ These are URL parameters - all parameters are optional.
 
 The list will be sorted in ascending order of start date.
 
-** URL **
+### URL
 
     https://whyjustrun.ca/events.{format}?start=###&end=###&club_id=##
 
