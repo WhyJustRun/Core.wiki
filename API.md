@@ -52,27 +52,35 @@ All club's in the WhyJustRun system are listed.
 
 ## Event List
 
-A list of all events a given user is organizing (HTTP Basic Auth required) (available in both 2.0.3, 3.0)
+**Formats**
 
-    https://whyjustrun.ca/iof/3.0/users/event_list.xml
+- IOF XML 3.0 (`.xml`) (use URL parameter `iof_version=3.0`)
+- IOF XML 2.0.3 (`.xml`) (use URL parameter `iof_version=2.0.3`)
+- Full Calendar JSON (`.json`)
+- iCal (`.ics`)
 
-A list of all events for a club
+(use the file extension to select the format)
 
-    https://whyjustrun.ca/iof/3.0/clubs/#{club_id}/event_list.xml?start=#{start_utc_timestamp}&end=#{end_utc_timestamp}
+**Parameters**
 
-A list of all significant events associated with a club (contains major events at nearby clubs, and national/international events)
+These are URL parameters - all parameters are optional.
 
-    https://whyjustrun.ca/iof/3.0/clubs/#{club_id}/event_list/significant.xml?start=#{start_utc_timestamp}&end=#{end_utc_timestamp}
-
-The start and end times are UTC Unix timestamps, and both are optional parameters.
+- `start`, `end` times (UTC Unix timestamps)
+- `club_id` (find events within a club)
+- `club_events` (default: `all`) (options: `none`, `significant`, `all`) (you must specify a `club_id` for this parameter to take effect)
+- `external_significant_events` (default: `none`) (options: `none`, `all`) - use to include events from other clubs that the members of the club may be interested (you must specify a `club_id` for this parameter to take effect)
+- `prefix_club_acronym` (default: `false`) (options: `true`, `false`, `external_only`) - add the club acronym to the beginning of the event name
+- `iof_version` (options: `2.0.3`, `3.0`) (required when using IOF xml format)
 
 The list will be sorted in ascending order of start date.
 
+    https://whyjustrun.ca/events.{format}?start=###&end=###&
+
 ## iCal Feed
 
-A standard iCal feed for use with any calendaring software (Google Calendar, Outlook, iCal, etc). Has upcoming and recently past events, but won't have all past events for a club.
+A standard iCal feed for use with any calendaring software (Google Calendar, Outlook, iCal, etc). Has all events ever organized by a club.
 
-    webcals://whyjustrun.ca/club/#{club_id}/events.ics
+    webcal://whyjustrun.ca/club/#{club_id}/events.ics
 
 Can also use https as the protocol if you don't need the webcal protocol handler.
 
