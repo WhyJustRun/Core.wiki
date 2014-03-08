@@ -74,7 +74,9 @@ These are URL parameters - all parameters are optional.
 
 The list will be sorted in ascending order of start date.
 
-    https://whyjustrun.ca/events.{format}?start=###&end=###&
+** URL **
+
+    https://whyjustrun.ca/events.{format}?start=###&end=###&club_id=##
 
 ## iCal Feed
 
