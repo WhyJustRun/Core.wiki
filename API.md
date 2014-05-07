@@ -50,6 +50,14 @@ Organization list is available in the IOF XML 3.0 Standard.
 
 All club's in the WhyJustRun system are listed.
 
+# Competitor List
+
+A competitor list is available in the IOF XML 3.0 Standard. This is handy for importing into your results software.
+
+    https://whyjustrun.ca/iof/3.0/competitor_list.xml
+
+All registered users in the WhyJustRun system are listed.
+
 ## Event List
 
 ### Formats
