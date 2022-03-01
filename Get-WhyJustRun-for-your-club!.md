@@ -35,7 +35,19 @@ Also upload a high resolution logo of your club from this page (at least 1000x10
 
 ## Home page
 
-Almost everyone that interacts with your club will use your home page, so it is important that it is awesome! Two thirds of the page are done for you automatically, pulling in your club's Facebook page updates, and your event calendar (which you will set up in the next section). That leaves the "Welcome" section. To edit this content, just click on "Welcome", and you will see the text magically becomes editable! You can enter information about your club here, and add photos using the rich text editor (note: no photo hosting is done by WhyJustRun, so you will have to link to photos hosted elsewhere, like Flickr or Facebook). Once you're done, just click Save and the welcome section contact will be updated. The click to edit functionality doesn't work everywhere, but it does work for the welcome section on the home page, maps page, contact page, and resource pages.
+Almost everyone that interacts with your club will use your home page, so it is important that it is awesome! There are three parts:
+
+### Welcome section
+
+To edit this content, just click on "Welcome", and you will see the text magically becomes editable! You can enter information about your club here, and add photos using the rich text editor (note: no photo hosting is done by WhyJustRun, so you will have to link to photos hosted elsewhere, like Flickr or Facebook). Once you're done, just click Save and the welcome section contact will be updated. The click to edit functionality doesn't work everywhere, but it does work for the welcome section on the home page, maps page, contact page, and resource pages.
+
+### Event calendar
+
+This is automatically populated. Information about adding events follows in the next section.
+
+### News feed
+
+By default, this shows updates from Orienteering Canada. To show your clubs updates, create a feed at [Juicer.io](https://www.juicer.io), and then update the clubsite to use that feed by going to "Admin" -> "Edit club configuration" -> "Juicer Feed URL"
 
 ## Events
 
