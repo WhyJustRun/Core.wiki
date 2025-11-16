@@ -1,3 +1,10 @@
+## ⚠️ Maintenance Status
+This project is no longer actively maintained. We are currently looking for maintainers to help continue the development and support of WhyJustRun.
+
+**Due to the lack of active maintenance, we are not on-boarding new clubs at this time.**
+
+If you are interested in becoming a maintainer or have questions, please contact us at [support@whyjustrun.ca](mailto:support@whyjustrun.ca).
+
 # Getting your clubsite
 
 The first step to using WhyJustRun is getting your clubsite, the web app that is specially for your club. We host the web app on our servers, and will initially set up your clubsite as as subdomain of whyjustrun.ca. You can later change the domain name once you are happy with your clubsite and are ready to replace your existing club website.
